@@ -559,6 +559,22 @@
     }
 
     /* 移除分页导航的上边框（---） */
+
+    /* 侧边栏收起按钮：docsify 默认主题只在窄屏显示，这里强制桌面端也显示 */
+    .sidebar-toggle {
+      display: block !important;
+      position: fixed;
+      top: 0;
+      left: var(--sidebar-width);
+      z-index: 10;
+      background: transparent;
+      width: 30px;
+      padding: 10px 15px;
+      transition: left 0.25s ease-in-out;
+    }
+    body.close .sidebar-toggle {
+      left: 0;
+    }
     .docsify-pagination-container {
       border-top: none;
     }
